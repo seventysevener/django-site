@@ -1,0 +1,28 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Django Blog</title>
+    <link href="{% static 'posts/chota.css' %}" rel="stylesheet">
+    <!-- <link rel="stylesheet" type="" href="https://cdn.simplecss.org/simple.min.css"> -->
+    <link rel="stylesheet" type="" href="{% static 'posts/custom.css' %}">
+</head>
+
+<body>
+    <header>
+        <nav class="nav">
+            <div class="nav-left">
+                <a class="active" href="{% url 'post_list' %}">Django Blog</a>
+            </div>
+        </nav>
+    </header>
+    <div class="container hero">
+        {% block content %}
+        {% endblock content %}
+    </div>
+</body>
+
+</html>

@@ -1,0 +1,11 @@
+{% extends "posts/base.html" %}
+
+{% block content %}
+<h1>Blog Detail</h1>
+<div>
+    <h2>{{ my_posts.title }}</h2>
+    <h3>{{ my_posts.created_on|date:"DATE_FORMAT"}}</h3>
+    <p>{{ my_posts.description }}</p>
+    <p>{{ my_posts.content }}</p>
+</div>
+{% endblock content %}
